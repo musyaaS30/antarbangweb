@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami - AntarBang Jasa Antar Barang</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+</head>
+<body class="font-sans">
+    <!-- Navbar (sama dengan index.html) -->
+    <nav class="navbar bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="images/logo.png" alt="AntarBang Logo" class="h-10 w-10 mr-3">
+                <a href="index.html" class="text-2xl font-bold text-red-600">Antar<span class="text-orange-500">Bang</span></a>
+            </div>
+            
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-700 hover:text-red-600">Beranda</a>
+                <a href="services.html" class="text-gray-700 hover:text-red-600">Layanan</a>
+                <a href="about.html" class="text-red-600 font-semibold hover:text-orange-500">Tentang Kami</a>
+                <a href="index.html#tracking" class="text-gray-700 hover:text-red-600">Lacak Paket</a>
+                <a href="index.html#contact" class="text-gray-700 hover:text-red-600">Kontak</a>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <a href="index.html#tracking" class="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 transition">Lacak Pengiriman</a>
+                <button id="mobile-menu-btn" class="md:hidden text-gray-700">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg px-4 py-3">
+            <a href="index.html" class="block py-2 text-gray-700 hover:text-red-600">Beranda</a>
+            <a href="services.html" class="block py-2 text-gray-700 hover:text-red-600">Layanan</a>
+            <a href="about.html" class="block py-2 text-red-600 font-semibold">Tentang Kami</a>
+            <a href="index.html#tracking" class="block py-2 text-gray-700 hover:text-red-600">Lacak Paket</a>
+            <a href="index.html#contact" class="block py-2 text-gray-700 hover:text-red-600">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="bg-gradient-to-r from-red-600 to-orange-500 text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Tentang AntarBang</h1>
+            <p class="text-xl max-w-3xl mx-auto">Perjalanan kami dalam menghubungkan barang dan orang di seluruh Indonesia sejak 2015</p>
+        </div>
+    </section>
+
+    <!-- About Content Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6">Siapa Kami?</h2>
+                    <p class="text-gray-600 mb-4">
+                        AntarBang adalah perusahaan jasa pengiriman barang yang didirikan pada tahun 2015 dengan visi untuk menjadi solusi pengiriman terdepan di Indonesia. Bermula dari sebuah usaha kecil dengan 3 armada pengiriman, kini kami telah berkembang menjadi perusahaan dengan jaringan pengiriman yang mencakup seluruh wilayah Indonesia.
+                    </p>
+                    <p class="text-gray-600 mb-4">
+                        Komitmen kami adalah memberikan layanan pengiriman yang aman, cepat, dan terjangkau kepada setiap pelanggan. Dengan teknologi terkini dan tim profesional, kami memastikan setiap paket yang dipercayakan kepada kami sampai tepat waktu dan dalam kondisi baik.
+                    </p>
+                    <p class="text-gray-600">
+                        Hingga saat ini, AntarBang telah melayani lebih dari 500.000 pelanggan dan mengirimkan lebih dari 2 juta paket ke berbagai penjuru Indonesia.
+                    </p>
+                </div>
+                <div class="flex justify-center">
+                    <img src="images/about-team.jpg" alt="Tim AntarBang" class="rounded-lg shadow-xl w-full max-w-lg">
+                </div>
+            </div>
+            
+            <!-- Visi Misi Section -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+                <div class="bg-red-50 p-8 rounded-xl">
+                    <div class="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-eye text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Visi Kami</h3>
+                    <p class="text-gray-700">
+                        Menjadi perusahaan pengiriman barang terdepan di Indonesia yang dikenal dengan keandalan, kecepatan, dan pelayanan terbaik kepada pelanggan.
+                    </p>
+                </div>
+                
+                <div class="bg-orange-50 p-8 rounded-xl">
+                    <div class="w-16 h-16 bg-orange-600 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-bullseye text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Misi Kami</h3>
+                    <ul class="text-gray-700 space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-orange-600 mt-1 mr-3"></i>
+                            <span>Menyediakan layanan pengiriman yang aman, cepat, dan terjangkau</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-orange-600 mt-1 mr-3"></i>
+                            <span>Mengembangkan teknologi untuk meningkatkan efisiensi dan transparansi</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-orange-600 mt-1 mr-3"></i>
+                            <span>Memberikan pengalaman pelanggan yang terbaik melalui layanan profesional</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Values Section -->
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Nilai-Nilai Kami</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">Nilai-nilai yang menjadi pedoman dalam setiap layanan yang kami berikan</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center p-6 border border-gray-200 rounded-xl hover:shadow-lg transition">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-shield-alt text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Keandalan</h3>
+                    <p class="text-gray-600">Setiap paket diperlakukan dengan hati-hati dan dikirim dengan tepat waktu.</p>
+                </div>
+                
+                <div class="text-center p-6 border border-gray-200 rounded-xl hover:shadow-lg transition">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-bolt text-red-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Kecepatan</h3>
+                    <p class="text-gray-600">Proses pengiriman yang efisien untuk memastikan barang cepat sampai.</p>
+                </div>
+                
+                <div class="text-center p-6 border border-gray-200 rounded-xl hover:shadow-lg transition">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-handshake text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Integritas</h3>
+                    <p class="text-gray-600">Bertindak jujur dan bertanggung jawab dalam setiap aspek layanan.</p>
+                </div>
+                
+                <div class="text-center p-6 border border-gray-200 rounded-xl hover:shadow-lg transition">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-heart text-orange-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Pelayanan</h3>
+                    <p class="text-gray-600">Memberikan pengalaman terbaik bagi setiap pelanggan kami.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (sama dengan index.html) -->
+    <footer class="bg-gray-900 text-white pt-12 pb-6">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <img src="images/logo.png" alt="AntarBang Logo" class="h-10 w-10 mr-3">
+                        <div class="text-2xl font-bold">Antar<span class="text-orange-500">Bang</span></div>
+                    </div>
+                    <p class="text-gray-400 mb-6">Layanan pengiriman barang terpercaya dengan jaminan keamanan dan ketepatan waktu.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook-f text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin-in text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Tautan Cepat</h3>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">Beranda</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white">Layanan</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white">Tentang Kami</a></li>
+                        <li><a href="index.html#tracking" class="text-gray-400 hover:text-white">Lacak Paket</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Layanan</h3>
+                    <ul class="space-y-3">
+                        <li><a href="services.html#regular" class="text-gray-400 hover:text-white">Pengiriman Reguler</a></li>
+                        <li><a href="services.html#express" class="text-gray-400 hover:text-white">Pengiriman Express</a></li>
+                        <li><a href="services.html#large" class="text-gray-400 hover:text-white">Pengiriman Barang Besar</a></li>
+                        <li><a href="services.html#international" class="text-gray-400 hover:text-white">Pengiriman Internasional</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Kontak Kami</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-orange-500 mr-3"></i>
+                            <span class="text-gray-400">Jl. Pengiriman No. 123, Jakarta Pusat</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone text-orange-500 mr-3"></i>
+                            <span class="text-gray-400">(021) 1234-5678</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-orange-500 mr-3"></i>
+                            <span class="text-gray-400">info@antarbang.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-clock text-orange-500 mr-3"></i>
+                            <span class="text-gray-400">Senin - Minggu: 24 Jam</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-6 text-center text-gray-400">
+                <p>&copy; 2023 AntarBang. Semua hak dilindungi undang-undang.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

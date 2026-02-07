@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AntarBang - Jasa Antar Barang Terpercaya</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+</head>
+<body class="font-sans">
+    <!-- Navbar -->
+    <nav class="navbar bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="images/logo.png" alt="AntarBang Logo" class="h-10 w-10 mr-3">
+                <a href="index.html" class="text-2xl font-bold text-red-600">Antar<span class="text-orange-500">Bang</span></a>
+            </div>
+            
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-red-600 font-semibold hover:text-orange-500">Beranda</a>
+                <a href="services.html" class="text-gray-700 hover:text-red-600">Layanan</a>
+                <a href="about.html" class="text-gray-700 hover:text-red-600">Tentang Kami</a>
+                <a href="#tracking" class="text-gray-700 hover:text-red-600">Lacak Paket</a>
+                <a href="#contact" class="text-gray-700 hover:text-red-600">Kontak</a>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <a href="#tracking" class="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 transition">Lacak Pengiriman</a>
+                <button id="mobile-menu-btn" class="md:hidden text-gray-700">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg px-4 py-3">
+            <a href="index.html" class="block py-2 text-red-600 font-semibold">Beranda</a>
+            <a href="services.html" class="block py-2 text-gray-700 hover:text-red-600">Layanan</a>
+            <a href="about.html" class="block py-2 text-gray-700 hover:text-red-600">Tentang Kami</a>
+            <a href="#tracking" class="block py-2 text-gray-700 hover:text-red-600">Lacak Paket</a>
+            <a href="#contact" class="block py-2 text-gray-700 hover:text-red-600">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero bg-gradient-to-r from-red-50 to-orange-50 py-16 md:py-24">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
+                    Kirim Barang Anda dengan <span class="text-red-600">Cepat</span> dan <span class="text-orange-500">Aman</span>
+                </h1>
+                <p class="text-gray-600 text-lg mb-8">
+                    AntarBang memberikan solusi pengiriman barang terbaik dengan jaminan keamanan dan ketepatan waktu. Melayani pengiriman dalam kota, luar kota, hingga ke seluruh Indonesia.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#services" class="bg-red-600 text-white px-6 py-3 rounded-lg text-lg font-semibold hover:bg-red-700 transition text-center">
+                        Lihat Layanan <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                    <a href="#tracking" class="bg-white text-red-600 border border-red-600 px-6 py-3 rounded-lg text-lg font-semibold hover:bg-red-50 transition text-center">
+                        Lacak Paket
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <img src="images/delivery-service.png" alt="Layanan Pengiriman AntarBang" class="rounded-lg shadow-xl w-full max-w-lg">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview Section -->
+    <section id="services" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Layanan Kami</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Kami menyediakan berbagai layanan pengiriman barang untuk memenuhi kebutuhan Anda</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-shipping-fast text-red-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Pengiriman Reguler</h3>
+                    <p class="text-gray-600 mb-6">Pengiriman standar dengan estimasi waktu sesuai jarak tempuh. Cocok untuk barang sehari-hari.</p>
+                    <a href="services.html#regular" class="text-red-600 font-semibold hover:text-red-800">Selengkapnya <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-rocket text-orange-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Pengiriman Express</h3>
+                    <p class="text-gray-600 mb-6">Pengiriman kilat untuk kebutuhan mendesak dengan prioritas tinggi. Barang sampai lebih cepat.</p>
+                    <a href="services.html#express" class="text-red-600 font-semibold hover:text-red-800">Selengkapnya <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-box text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Pengiriman Barang Besar</h3>
+                    <p class="text-gray-600 mb-6">Layanan khusus untuk barang berukuran besar dan berat dengan penanganan khusus.</p>
+                    <a href="services.html#large" class="text-red-600 font-semibold hover:text-red-800">Selengkapnya <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="services.html" class="inline-block bg-red-600 text-white px-8 py-3 rounded-lg text-lg font-semibold hover:bg-red-700 transition">
+                    Lihat Semua Layanan
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tracking Section -->
+    <section id="tracking" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto bg-white rounded-xl shadow-lg p-8">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-4">Lacak Pengiriman Anda</h2>
+                    <p class="text-gray-600">Masukkan nomor resi pengiriman untuk mengetahui status barang Anda</p>
+                </div>
+                
+                <form id="tracking-form" class="mb-8">
+                    <div class="flex flex-col md:flex-row">
+                        <input type="text" id="tracking-number" placeholder="Masukkan nomor resi (contoh: AB123456789ID)" class="flex-grow p-4 border border-gray-300 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent mb-4 md:mb-0">
+                        <button type="submit" class="bg-red-600 text-white px-6 py-4 rounded-r-lg font-semibold hover:bg-red-700 transition md:w-auto w-full">
+                            Lacak Paket <i class="fas fa-search ml-2"></i>
+                        </button>
+                    </div>
+                </form>
+                
+                <div id="tracking-result" class="hidden">
+                    <h3 class="text-xl font-bold text-gray-800 mb-6">Status Pengiriman</h3>
+                    
+                    <div class="relative">
+                        <!-- Progress bar -->
+                        <div class="absolute left-0 top-0 h-full w-1 bg-gray-200 ml-4"></div>
+                        
+                        <!-- Step 1: Diterima -->
+                        <div class="flex items-center mb-8 relative">
+                            <div class="w-8 h-8 rounded-full bg-green-600 z-10 flex items-center justify-center">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-gray-800">Paket Diterima</h4>
+                                <p class="text-gray-600">Paket telah diterima di gudang Jakarta Pusat</p>
+                                <p class="text-gray-500 text-sm">12 Juli 2023, 09:30 WIB</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 2: Dalam Perjalanan -->
+                        <div class="flex items-center mb-8 relative">
+                            <div class="w-8 h-8 rounded-full bg-red-600 z-10 flex items-center justify-center">
+                                <i class="fas fa-shipping-fast text-white text-sm"></i>
+                            </div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-gray-800">Dalam Perjalanan</h4>
+                                <p class="text-gray-600">Paket sedang dalam perjalanan ke Bandung</p>
+                                <p class="text-gray-500 text-sm">12 Juli 2023, 14:15 WIB</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 3: Akan Dikirim -->
+                        <div class="flex items-center relative">
+                            <div class="w-8 h-8 rounded-full bg-gray-300 z-10 flex items-center justify-center">
+                                <i class="fas fa-clock text-gray-600 text-sm"></i>
+                            </div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-gray-800">Akan Dikirim</h4>
+                                <p class="text-gray-600">Paket akan dikirim ke alamat tujuan</p>
+                                <p class="text-gray-500 text-sm">Estimasi: 13 Juli 2023, 09:00-12:00 WIB</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="tracking-placeholder" class="text-center p-8 border-2 border-dashed border-gray-300 rounded-lg">
+                    <i class="fas fa-box-open text-gray-400 text-5xl mb-4"></i>
+                    <p class="text-gray-500">Masukkan nomor resi untuk melihat status pengiriman</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-900 text-white pt-12 pb-6">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <img src="images/logo.png" alt="AntarBang Logo" class="h-10 w-10 mr-3">
+                        <div class="text-2xl font-bold">Antar<span class="text-orange-500">Bang</span></div>
+                    </div>
+                    <p class="text-gray-400 mb-6">Layanan pengiriman barang terpercaya dengan jaminan keamanan dan ketepatan waktu.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook-f text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin-in text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Tautan Cepat</h3>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">Beranda</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white">Layanan</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white">Tentang Kami</a></li>
+                        <li><a href="#tracking" class="text-gray-400 hover:text-white">Lacak Paket</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Layanan</h3>
+                    <ul class="space-y-3">
+                        <li><a href="services.html#regular" class="text-gray-400 hover:text-white">Pengiriman Reguler</a></li>
+                        <li><a href="services.html#express" class="text-gray-400 hover:text-white">Pengiriman Express</a></li>
+                        <li><a href="services.html#large" class="text-gray-400 hover:text-white">Pengiriman Barang Besar</a></li>
+                        <li><a href="services.html#international" class="text-gray-400 hover:text-white">Pengiriman Internasional</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Kontak Kami</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-orange-500 mr-3"></i>
+                            <span class="text-gray-400">Jl. Pengiriman No. 123, Jakarta Pusat</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone text-orange-500 mr-3"></i>
+                            <span class="text-gray-400">(021) 1234-5678</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-orange-500 mr-3"></i>
+                            <span class="text-gray-400">info@antarbang.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-clock text-orange-500 mr-3"></i>
+                            <span class="text-gray-400">Senin - Minggu: 24 Jam</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-6 text-center text-gray-400">
+                <p>&copy; 2023 AntarBang. Semua hak dilindungi undang-undang.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
